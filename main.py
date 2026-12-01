@@ -2,6 +2,14 @@
 
 Writes one line of programmer comedy about rubber-duck debugging to
 /output/entry.txt. Pure stdlib only (os, sys).
+
+Why it lands: every programmer has explained a bug out loud to a
+silent object and found the fix mid-sentence — the duck is the
+perfect straight man because it never interrupts. The joke flips the
+credit at the end: the mute bystander who did nothing gets praised
+at standup, while the engineer who fixed it watches. It is a desk
+story, not a setup-and-punchline gag, which is why it reads like
+something a teammate would actually say.
 """
 
 import os
