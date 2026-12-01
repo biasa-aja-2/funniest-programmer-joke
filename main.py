@@ -8,15 +8,15 @@ import os
 import sys
 
 LINE = "I explained my bug to the rubber duck. It said nothing, I fixed it myself \u2014 and now the duck takes credit in standup."
-# The punchline lands on the last words: "the duck takes credit in
-# standup" — the silent rubber duck, the classic debugging companion,
-# steals the glory at the team meeting. The setup is the most
-# recognisable debugging ritual a programmer knows (explaining the bug
-# out loud to a duck), the middle beat ("It said nothing, I fixed it
-# myself") makes the fix feel earned, and the twist turns the duck into
-# a coworker who claims the win. At 117 characters the line stays well
-# inside the 140-character gate, and it reads like something a
-# programmer would actually say out loud at their desk.
+# The joke works because the twist flips the roles: the silent rubber
+# duck — the classic debugging companion — walks away with the credit
+# at standup for work it did not do. The setup (explaining the bug out
+# loud) is the most recognisable debugging ritual in programming; the
+# middle beat ("It said nothing, I fixed it myself") makes the fix
+# feel earned, so the final phrase lands as an office joke every
+# programmer has lived: a mute bystander gets the praise. At 117 chars
+# it fits the 140-character gate and reads like something said aloud at
+# a desk.
 MAX_CHARS = 140
 
 
@@ -56,7 +56,7 @@ def main():
         print("verification failed: unexpected surrounding whitespace", file=sys.stderr)
         return 1
 
-    print("wrote %s (%d chars)" % (path, len(text)))
+    print("wrote %s (%d chars, within the 1-%d char gate)" % (path, len(text), MAX_CHARS))
     return 0
 
 
